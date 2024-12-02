@@ -43,7 +43,7 @@ Le pipeline est organisé dans les répertoires suivants :
 * Appel de variantes : Appelle les variantes en utilisant samtools et bcftools.
 * Contribution
 
-Afin de faciliter l'utilisation du pipeline, vous pouvez utilisez un serveurs informatiques tel que Manitou (Institut de Biologie Intégrative et des Systèmes) pour les travaux bio-informatiques particulièrement gourmands en mémoire et en temps. 
+Afin de faciliter l'utilisation du pipeline, vous pouvez utilisez un serveur informatique tel que Manitou (Institut de Biologie Intégrative et des Systèmes) pour les travaux bio-informatiques particulièrement gourmands en mémoire et en temps. 
 
 ***
 _Nous accueillons les contributions ! Pour contribuer :_
