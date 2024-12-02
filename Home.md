@@ -32,6 +32,8 @@ Le pipeline est organisé dans les répertoires suivants :
 ├── Script/                 # Script principal du pipeline
 ├── Logs/                   # Fichiers journaux pour chaque étape
 └── README.md               # Documentation du pipeline
+***
+
 
 # Étapes détaillées
 * Démultiplexage : Utilise sabre pour séparer les lectures en fonction des codes-barres.
