@@ -33,7 +33,7 @@ Le pipeline est organisé dans les répertoires suivants :
 ├── Logs/                   # Fichiers journaux pour chaque étape
 └── README.md               # Documentation du pipeline
 
-Étapes détaillées
+# Étapes détaillées
 * Démultiplexage : Utilise sabre pour séparer les lectures en fonction des codes-barres.
 * Contrôle de qualité : Exécute FastQC avant et après le découpage.
 * Découpage : Utilise cutadapt pour découper les adaptateurs et les bases de faible qualité.
