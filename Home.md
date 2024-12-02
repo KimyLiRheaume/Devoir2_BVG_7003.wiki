@@ -41,19 +41,19 @@ Le pipeline est organisé dans les répertoires suivants :
 * Appel de variantes : Appelle les variantes en utilisant samtools et bcftools.
 * Contribution
 
-Nous accueillons les contributions ! Pour contribuer :
+_Nous accueillons les contributions ! Pour contribuer :_
 
-Forkez le dépôt.
-Créez une nouvelle branche :
-git checkout -b feature-branch
-Apportez vos modifications.
-Validez vos modifications :
-git commit -am 'Ajouter une nouvelle fonctionnalité'
-Poussez vers la branche :
-git push origin feature-branch
-Créez une nouvelle Pull Request.
-Licence
-Ce projet est sous licence MIT. Voir le fichier LICENSE pour plus de détails.
+1. Forkez le dépôt.
+1. Créez une nouvelle branche :
+1. git checkout -b feature-branch
+1. Apportez vos modifications.
+1. Validez vos modifications :
+1. git commit -am 'Ajouter une nouvelle fonctionnalité'
+1. Poussez vers la branche :
+1. git push origin feature-branch
+1. Créez une nouvelle Pull Request.
+
+
 
 N'hésitez pas à personnaliser ce modèle pour mieux correspondre aux spécificités de votre projet. Si vous avez besoin de sections plus détaillées ou d'informations supplémentaires, faites-le moi savoir !
 
