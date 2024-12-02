@@ -43,6 +43,7 @@ Le pipeline est organisé dans les répertoires suivants :
 * Appel de variantes : Appelle les variantes en utilisant samtools et bcftools.
 * Contribution
 
+***
 _Nous accueillons les contributions ! Pour contribuer :_
 
 1. Forkez le dépôt.
