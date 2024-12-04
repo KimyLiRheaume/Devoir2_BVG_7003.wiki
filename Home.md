@@ -1,7 +1,3 @@
-Voici la documentation complète avec les dépendances ajoutées au début du wiki, suivie de toutes les étapes et informations pertinentes pour chaque phase du pipeline.
-
----
-
 # **Pipeline Universel pour l'Appel de Variants**
 
 ## **Introduction**  
@@ -305,5 +301,3 @@ Ce pipeline génère un fichier VCF contenant les variants appelés après avoir
 Si vous rencontrez des erreurs pendant l'exécution du pipeline, consultez les journaux pour diagnostiquer les problèmes. 
 
 ---
-
-Souhaitez-vous que je génère un fichier PDF ou Markdown pour cette documentation complète ?
